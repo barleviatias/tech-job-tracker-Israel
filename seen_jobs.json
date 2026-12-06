@@ -412,5 +412,27 @@
       "project management"
     ],
     "discovered_at": "2026-12-01T21:25:47.012094"
+  },
+  {
+    "company": "Dialog",
+    "title": "מנהל פרויקט חומרה",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Israel",
+    "url": "https://www.dialog.co.il/high-tech/jobs/hardware/pm",
+    "experience": "Not explicitly restricted to high experience levels, suitable for junior/mid candidates.",
+    "skill_tags": [],
+    "discovered_at": "2026-12-06T15:42:32.841821"
+  },
+  {
+    "company": "wolt",
+    "title": "Operations Associate, Trust and Safety Operations Full-time Ramat Gan, Israel",
+    "referral_contact": "הגשה ישירה באתר (ללא רפרל)",
+    "referral_type": "הגשה ישירה",
+    "location": "Ramat Gan",
+    "url": "https://careers.wolt.com/en/jobs/1/8443149",
+    "experience": "Entry level / operations associate role accepting 0-2 YOE",
+    "skill_tags": [],
+    "discovered_at": "2026-12-06T15:43:11.724287"
   }
 ]
